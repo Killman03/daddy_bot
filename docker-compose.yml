@@ -1,0 +1,12 @@
+﻿services:
+  daddy-bot:
+    build: .
+    container_name: daddy-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - daddy_bot_tmp:/tmp/daddy-bot
+
+volumes:
+  daddy_bot_tmp:
